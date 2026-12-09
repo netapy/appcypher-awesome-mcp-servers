@@ -337,6 +337,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Financial data and cryptocurrency information services.
 
+- <img src="https://folio.ordalie.com/icon-512.png" height="14"/> [Folio by Ordalie](https://github.com/OrdalieTech/folio-mcp) - Free zero-auth remote MCP server (`https://folio.ordalie.com/mcp`) for 80M+ official legal entities across 26 countries: KYC/KYB dossiers, directors, UBOs, ownership graphs, 6-regime sanctions, NAF financial benchmarks & French DVF real estate.
 - <img src="https://docs.octagonagents.com/logo.svg" alt="Octagon Logo" height="14"/> [Octagon](https://github.com/OctagonAI/octagon-mcp-server)<sup><sup>⭐</sup></sup> - Deliver real-time market intelligence with extensive private and public market data.
 - <img src="https://cdn.simpleicons.org/coinmarketcap/FF8C00" height="14"/> [CoinMarket](https://github.com/anjor/coinmarket-mcp-server) - Coinmarket API integration for cryptocurrency data
 - <img src="https://www.chargebee.com/static/resources/brand/favicon.png" height="14"> [Chargebee](https://github.com/chargebee/agentkit/tree/main/modelcontextprotocol)<sup><sup>⭐</sup></sup> - MCP Server that connects AI agents to [Chargebee platform](https://www.chargebee.com).
